@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Seleccionar luces</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>💡 Iluminación de tu casa</h1>
+
+        <h2>Casa {{ casa.nombre }}</h2>
+
+        <p>
+            Tu vivienda tiene {{ casa.metros }} metros cuadrados.
+        </p>
+
+        <p>
+            Ahora selecciona cuántas luces tendrá tu casa.
+        </p>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>💡 4 luces</h3>
+
+                <a href="{{ url_for('elegir_dispositivos', tamano=tamano, luces=4) }}">
+                    Seleccionar
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>💡 7 luces</h3>
+
+                <a href="{{ url_for('elegir_dispositivos', tamano=tamano, luces=7) }}">
+                    Seleccionar
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>💡 10 luces</h3>
+
+                <a href="{{ url_for('elegir_dispositivos', tamano=tamano, luces=10) }}">
+                    Seleccionar
+                </a>
+            </div>
+
+        </div>
+
+        <a class="volver" href="{{ url_for('inicio') }}">
+            Volver al inicio
+        </a>
+
+    </div>
+
+</body>
+</html>

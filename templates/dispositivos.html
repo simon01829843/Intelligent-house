@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dispositivos inteligentes</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>🔋 Dispositivos de tu hogar</h1>
+
+        <h2>Tu casa {{ casa.nombre }}</h2>
+
+        <p>
+            Has seleccionado {{ luces }} luces.
+        </p>
+
+        <p>
+            ¿Cuántos dispositivos tendrá tu casa?
+        </p>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>📱 3 dispositivos</h3>
+
+                <a href="{{ url_for('resultado', tamano=tamano, luces=luces, dispositivos=3) }}">
+                    Seleccionar
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>💻 7 dispositivos</h3>
+
+                <a href="{{ url_for('resultado', tamano=tamano, luces=luces, dispositivos=7) }}">
+                    Seleccionar
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>📺 10 dispositivos</h3>
+
+                <a href="{{ url_for('resultado', tamano=tamano, luces=luces, dispositivos=10) }}">
+                    Seleccionar
+                </a>
+            </div>
+
+        </div>
+
+        <a class="volver"
+           href="{{ url_for('elegir_luces', tamano=tamano) }}">
+            Volver
+        </a>
+
+    </div>
+
+</body>
+</html>

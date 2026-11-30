@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Casa Inteligente</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>🏡 Casa Inteligente</h1>
+
+        <h2>¡Diseña tu casa ecológica!</h2>
+
+        <p>
+            Primero selecciona el tamaño de tu vivienda.
+        </p>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>🏠 Pequeña</h3>
+                <p>60 metros cuadrados</p>
+
+                <a href="{{ url_for('elegir_luces', tamano='pequena') }}">
+                    Seleccionar
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🏡 Mediana</h3>
+                <p>100 metros cuadrados</p>
+
+                <a href="{{ url_for('elegir_luces', tamano='mediana') }}">
+                    Seleccionar
+                </a>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🏘️ Grande</h3>
+                <p>150 metros cuadrados</p>
+
+                <a href="{{ url_for('elegir_luces', tamano='grande') }}">
+                    Seleccionar
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resultado energético</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>🌱 Resultado de tu casa inteligente</h1>
+
+        <div class="resultado">
+
+            <h2>🏡 Casa {{ casa.nombre }}</h2>
+
+            <p>
+                Tamaño: {{ casa.metros }} metros cuadrados
+            </p>
+
+            <p>
+                Cantidad de luces: {{ luces }}
+            </p>
+
+            <p>
+                Dispositivos: {{ dispositivos }}
+            </p>
+
+            <div class="puntaje">
+
+                <h2>{{ eficiencia }} / 100</h2>
+
+                <p>Puntaje de eficiencia energética</p>
+
+            </div>
+
+            <h3>{{ mensaje }}</h3>
+
+        </div>
+
+        <a href="{{ url_for('inicio') }}">
+            Crear otra casa
+        </a>
+
+    </div>
+
+</body>
+</html>

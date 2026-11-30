@@ -1,0 +1,106 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #e8f5e9;
+    color: #24412c;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+h1 {
+    color: #237a45;
+}
+
+h2 {
+    color: #388e5b;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    width: 230px;
+    padding: 25px 15px;
+    background-color: #f1f8e9;
+    border: 2px solid #a5d6a7;
+    border-radius: 15px;
+}
+
+.tarjeta h3 {
+    color: #276b3d;
+}
+
+a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #2e8b57;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+a:hover {
+    background-color: #1b5e35;
+}
+
+.volver {
+    background-color: #607d8b;
+}
+
+.resultado {
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #f1f8e9;
+    border-radius: 15px;
+}
+
+.puntaje {
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #dcedc8;
+    border-radius: 15px;
+}
+
+.puntaje h2 {
+    font-size: 45px;
+    color: #237a45;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .contenedor {
+        padding: 20px 12px;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+}
